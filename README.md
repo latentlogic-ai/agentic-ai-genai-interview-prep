@@ -3,7 +3,7 @@
 Production-focused interview questions, architectural patterns, and system design guides for **AI Engineers, ML Engineers, and Data Scientists** targeting top product and analytics firms.
 
 > 📘 **Want the complete 12-page PDF Playbook (with model answers, Fintech system design case studies & a 4-week prep checklist)?**  
-> 👉 **[Download Free on Topmate](https://topmate.io)**
+> 👉 **[Download Free on Topmate](https://topmate.io/mentorai/2466187)**
 
 ---
 
@@ -35,8 +35,8 @@ Modern GenAI interviews have moved past basic prompt tricks and simple LLM wrapp
 
 ## Deep-Dive Technical Articles
 
-* **[Permission-Aware Retrieval: The Missing Piece in Enterprise RAG](https://medium.com)** — How to prevent unauthorized data leakage in multi-user RAG systems.
-* **[Understanding Membership Reward Points in Finance](https://medium.com)** — Unit economics, breakage, and domain logic for Fintech Data Science interviews.
+* **[Permission-Aware Retrieval: The Missing Piece in Enterprise RAG](https://medium.com/@latentlogic/permission-aware-retrieval-the-missing-piece-in-enterprise-rag-ab5e04c6da60)** — How to prevent unauthorized data leakage in multi-user RAG systems.
+* **[Understanding Membership Reward Points in Finance](https://medium.com/@latentlogic/understanding-membership-reward-points-in-finance-e1e59ddb8f93)** — Unit economics, breakage, and domain logic for Fintech Data Science interviews.
 
 ---
 
