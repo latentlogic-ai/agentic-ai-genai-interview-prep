@@ -57,7 +57,7 @@ Modern GenAI interviews have moved past basic prompt tricks and simple LLM wrapp
 
 ## 1:1 Mentorship & Mock Interviews
 
-Curated by **AI Mentor** — Senior Data Scientist (Ex-Oracle & Sigmoid | MS, UNC Raleigh):
+Curated by **AI Mentor** — Senior Data Scientist (Ex-Oracle & Sigmoid | MS, NCSU Raleigh):
 
 * **📘 Free 12-Page GenAI & Agentic AI Interview Playbook:** [Download Free](https://topmate.io/mentorai/2466187)
 * **🎯 1:1 GenAI & Agentic AI Mock Interview (RAG, LangGraph, MCP):** [Book Session](https://topmate.io/mentorai/2228680)
