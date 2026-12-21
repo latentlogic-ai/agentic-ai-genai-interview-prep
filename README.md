@@ -36,11 +36,12 @@ Modern GenAI interviews have moved past basic prompt tricks and simple LLM wrapp
 ## Deep-Dive Technical Articles
 
 ### Production GenAI, LLMs & Enterprise RAG
-* **[Why LLMs Work in Demos — but Break in Production](https://medium.com/@latentlogic/why-llms-work-in-demos-but-fail-in-production-3f3981812243)** — Real-world failure modes, latency traps, and reliability gaps when moving from prototypes to enterprise scale.
-* **[Permission-Aware Retrieval: The Missing Piece in Enterprise RAG](https://medium.com/@latentlogic/permission-aware-retrieval-the-missing-piece-in-enterprise-rag-ab5e04c6da60)** — Enforcing user-scoped RBAC and document-level access control at the retrieval layer.
-* **[The Cost of Forced LLM Adoption](https://medium.com/@latentlogic/the-cost-of-forced-llm-adoption-bf8d216acf38)** — When deterministic pipelines or classical ML outperform over-engineered LLM wrappers.
-* **[From GPT‑4 to Free LLMs: A Painful Lesson in GenAI Summarization](https://medium.com/@latentlogic/from-gpt-4-to-free-llms-a-painful-lesson-in-genai-summarization-80e90a3a08b5)** — Practical trade-offs in model distillation, cost optimization, and output quality degradation.
-* **[Are We Losing Fundamental Coding Skills in the Age of GenAI?](https://medium.com/@latentlogic/are-we-losing-fundamental-coding-skills-in-the-age-of-genai-3445bbc17c11)** — Balancing AI coding assistants with core software engineering and debugging fundamentals.
+* **[Naive RAG vs. Corrective RAG vs. Agentic RAG: How to Answer Production Retrieval Questions in 2027](https://medium.com/@latentlogic/naive-rag-vs-corrective-rag-vs-agentic-rag-how-to-answer-production-retrieval-questions-in-2027-57d779cd534e)** — Moving beyond single-pass vector search with hybrid retrieval, relevance grading gates, and multi-tool agent orchestration.
+* **[Why LLMs Work in Demos — but Break in Production](https://medium.com)** — Real-world failure modes, latency traps, and reliability gaps when moving from prototypes to enterprise scale.
+* **[Permission-Aware Retrieval: The Missing Piece in Enterprise RAG](https://medium.com)** — Enforcing user-scoped RBAC and document-level access control at the retrieval layer.
+* **[The Cost of Forced LLM Adoption](https://medium.com)** — When deterministic pipelines or classical ML outperform over-engineered LLM wrappers.
+* **[From GPT‑4 to Free LLMs: A Painful Lesson in GenAI Summarization](https://medium.com)** — Practical trade-offs in model distillation, cost optimization, and output quality degradation.
+* **[Are We Losing Fundamental Coding Skills in the Age of GenAI?](https://medium.com)** — Balancing AI coding assistants with core software engineering and debugging fundamentals.
 
 ### Fintech ML, Credit Risk & Fraud Detection
 * **[The Hard Truth About Fraud Detection in Fintech](https://medium.com/@latentlogic/the-hard-truth-about-fraud-detection-in-fintech-b4e390ae3f07)** — Handling extreme class imbalance, adversarial drift, and real-time latency constraints in payment fraud.
